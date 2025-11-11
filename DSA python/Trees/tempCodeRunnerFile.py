@@ -1,0 +1,8 @@
+print("INORDER TRAVERSAL")
+# root.inOrder()
+# print()
+# print("PREORDER TRAVERSAL")
+# root.preOrder()
+# print()
+# print("POSTORDER TRAVERSAL")
+# root.postOrder()
